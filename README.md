@@ -111,9 +111,7 @@ Log in again afterwards, because the role is stored inside the token.
 
 ## Deployment
 
-Deployed on Railway with a managed MySQL database.
-
-Live URL: _add your Railway link here after deploying_
+Live URL: 
 
 ## Author
 
